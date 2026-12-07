@@ -1,0 +1,11 @@
+project: savantenvs/cava
+target: fuzz_config
+
+cmds:
+  - cmd: /mayhem/fuzz_config
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_config/testsuite
