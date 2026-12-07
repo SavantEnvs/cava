@@ -1,0 +1,17 @@
+[general]
+bars = 20
+[color]
+gradient = 1
+gradient_count = 3
+gradient_color_1 = '#59cc33'
+gradient_color_2 = '#cccc33'
+gradient_color_3 = '#cc3333'
+theme = tricolor
+[eq]
+1 = 1
+2 = 1.5
+3 = 0.5
+[output]
+method = raw
+raw_target = /dev/null
+data_format = binary
